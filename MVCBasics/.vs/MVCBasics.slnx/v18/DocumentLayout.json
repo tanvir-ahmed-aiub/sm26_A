@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\mvcbasics\\mvcbasics\\views\\student\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|solutionrelative:mvcbasics\\views\\student\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\mvcbasics\\mvcbasics\\views\\course\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|solutionrelative:mvcbasics\\views\\course\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\mvcbasics\\mvcbasics\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|solutionrelative:mvcbasics\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\mvcbasics\\mvcbasics\\views\\course\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|solutionrelative:mvcbasics\\views\\course\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\mvcbasics\\mvcbasics\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|solutionrelative:mvcbasics\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\mvcbasics\\mvcbasics\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|solutionrelative:mvcbasics\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\mvcbasics\\mvcbasics\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|solutionrelative:mvcbasics\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\mvcbasics\\mvcbasics\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|solutionrelative:mvcbasics\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\mvcbasics\\mvcbasics\\views\\student\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|solutionrelative:mvcbasics\\views\\student\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\mvcbasics\\mvcbasics\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|solutionrelative:mvcbasics\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\mvcbasics\\mvcbasics\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|solutionrelative:mvcbasics\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\mvcbasics\\mvcbasics\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3961666-E06B-48C2-9F95-D4BCC826A2D6}|MVCBasics\\MVCBasics.csproj|solutionrelative:mvcbasics\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Views\\Course\\Details.cshtml",
+              "RelativeDocumentMoniker": "MVCBasics\\Views\\Course\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Views\\Course\\Details.cshtml",
+              "RelativeToolTip": "MVCBasics\\Views\\Course\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-16T08:14:08.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Views\\Course\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCBasics\\Views\\Course\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Views\\Course\\Index.cshtml",
+              "RelativeToolTip": "MVCBasics\\Views\\Course\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-16T08:06:46.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "MVCBasics\\Models\\Course.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Models\\Course.cs",
+              "RelativeToolTip": "MVCBasics\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T08:04:12.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Views\\Student\\CourseController.cs",
+              "RelativeDocumentMoniker": "MVCBasics\\Views\\Student\\CourseController.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Views\\Student\\CourseController.cs",
+              "RelativeToolTip": "MVCBasics\\Views\\Student\\CourseController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T08:03:49.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Views\\Student\\Details.cshtml",
+              "RelativeDocumentMoniker": "MVCBasics\\Views\\Student\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Views\\Student\\Details.cshtml",
+              "RelativeToolTip": "MVCBasics\\Views\\Student\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-16T08:02:17.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Views\\Student\\Login.cshtml",
+              "RelativeDocumentMoniker": "MVCBasics\\Views\\Student\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Views\\Student\\Login.cshtml",
+              "RelativeToolTip": "MVCBasics\\Views\\Student\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-16T07:31:32.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCBasics\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "MVCBasics\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBUAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-16T07:26:38.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Program.cs",
+              "RelativeDocumentMoniker": "MVCBasics\\Program.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Program.cs",
+              "RelativeToolTip": "MVCBasics\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T06:51:57.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "MVCBasics\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "MVCBasics\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwBMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T07:22:07.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCBasics\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "MVCBasics\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-16T06:52:25.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "MVCBasics\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "MVCBasics\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T06:52:17.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "MVCBasics\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\MVCBasics\\MVCBasics\\Models\\Student.cs",
+              "RelativeToolTip": "MVCBasics\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T07:40:57.946Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
