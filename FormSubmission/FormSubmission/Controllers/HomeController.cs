@@ -6,11 +6,14 @@ namespace FormSubmission.Controllers
 {
     public class HomeController : Controller
     {
-
+        [HttpGet]
         public IActionResult Login() { 
             return View();
         }
-
+        [HttpPost]
+        public IActionResult Login(string Username, string Password) { 
+            return View();
+        }
         public IActionResult Index()
         {
             return View();
