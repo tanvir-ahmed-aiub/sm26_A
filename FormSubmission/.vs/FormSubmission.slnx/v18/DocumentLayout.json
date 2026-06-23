@@ -3,16 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\FormSubmission\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7ACCC4FD-FAEB-BFBD-94A0-FDD348F98DFD}|FormSubmission\\FormSubmission.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\formsubmission\\formsubmission\\views\\home\\registration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7ACCC4FD-FAEB-BFBD-94A0-FDD348F98DFD}|FormSubmission\\FormSubmission.csproj|solutionrelative:formsubmission\\views\\home\\registration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ACCC4FD-FAEB-BFBD-94A0-FDD348F98DFD}|FormSubmission\\FormSubmission.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\formsubmission\\formsubmission\\models\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ACCC4FD-FAEB-BFBD-94A0-FDD348F98DFD}|FormSubmission\\FormSubmission.csproj|solutionrelative:formsubmission\\models\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7ACCC4FD-FAEB-BFBD-94A0-FDD348F98DFD}|FormSubmission\\FormSubmission.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\formsubmission\\formsubmission\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7ACCC4FD-FAEB-BFBD-94A0-FDD348F98DFD}|FormSubmission\\FormSubmission.csproj|solutionrelative:formsubmission\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7ACCC4FD-FAEB-BFBD-94A0-FDD348F98DFD}|FormSubmission\\FormSubmission.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\formsubmission\\formsubmission\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7ACCC4FD-FAEB-BFBD-94A0-FDD348F98DFD}|FormSubmission\\FormSubmission.csproj|solutionrelative:formsubmission\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7ACCC4FD-FAEB-BFBD-94A0-FDD348F98DFD}|FormSubmission\\FormSubmission.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\formsubmission\\formsubmission\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7ACCC4FD-FAEB-BFBD-94A0-FDD348F98DFD}|FormSubmission\\FormSubmission.csproj|solutionrelative:formsubmission\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ACCC4FD-FAEB-BFBD-94A0-FDD348F98DFD}|FormSubmission\\FormSubmission.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\formsubmission\\formsubmission\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7ACCC4FD-FAEB-BFBD-94A0-FDD348F98DFD}|FormSubmission\\FormSubmission.csproj|solutionrelative:formsubmission\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,11 +30,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
+              "Title": "Registration.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\FormSubmission\\FormSubmission\\Models\\Registration.cs",
+              "RelativeDocumentMoniker": "FormSubmission\\Models\\Registration.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\FormSubmission\\FormSubmission\\Models\\Registration.cs",
+              "RelativeToolTip": "FormSubmission\\Models\\Registration.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwBUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T06:55:53.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Registration.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\FormSubmission\\FormSubmission\\Views\\Home\\Registration.cshtml",
+              "RelativeDocumentMoniker": "FormSubmission\\Views\\Home\\Registration.cshtml",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\FormSubmission\\FormSubmission\\Views\\Home\\Registration.cshtml",
+              "RelativeToolTip": "FormSubmission\\Views\\Home\\Registration.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwCQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-23T06:48:26.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\FormSubmission\\FormSubmission\\Program.cs",
               "RelativeDocumentMoniker": "FormSubmission\\Program.cs",
@@ -34,30 +68,31 @@
               "RelativeToolTip": "FormSubmission\\Program.cs",
               "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T08:19:04.441Z"
+              "WhenOpened": "2026-06-16T08:19:04.441Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Login.cshtml",
               "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\FormSubmission\\FormSubmission\\Views\\Home\\Login.cshtml",
               "RelativeDocumentMoniker": "FormSubmission\\Views\\Home\\Login.cshtml",
               "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\FormSubmission\\FormSubmission\\Views\\Home\\Login.cshtml",
               "RelativeToolTip": "FormSubmission\\Views\\Home\\Login.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-06-16T08:17:38.945Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\FormSubmission\\FormSubmission\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "FormSubmission\\Controllers\\HomeController.cs",
               "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\FormSubmission\\FormSubmission\\Controllers\\HomeController.cs",
               "RelativeToolTip": "FormSubmission\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwBMAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-16T08:17:18.14Z",
               "EditorCaption": ""
