@@ -1,4 +1,5 @@
 ﻿
+using FormSubmission.Validations;
 using System.ComponentModel.DataAnnotations;
 
 namespace FormSubmission.Models
@@ -12,6 +13,9 @@ namespace FormSubmission.Models
         [StringLength(15, MinimumLength =5)]
         public string Uname { get; set; }
         [Required]
+        //[RegularExpression("")]
+        public string Id { get; set; }
+        [Required]
         [EmailAddress]
         public string Email { get; set; }
         [Required]
@@ -23,6 +27,8 @@ namespace FormSubmission.Models
         [Required]
         [Range(1,40)]
         public int Roll { get; set; }
+        [ValidateDob]
+        public DateTime Dob { get; set; }
 
     }
 }
