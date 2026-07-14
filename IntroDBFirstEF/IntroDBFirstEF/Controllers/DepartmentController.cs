@@ -32,5 +32,12 @@ namespace IntroDBFirstEF.Controllers
             }
             return View(d);
         }
+        public IActionResult Details(int id) {
+            //primary key searching
+            var data = db.Departments.Find(id);
+            return View(data);
+
+
+        }
     }
 }

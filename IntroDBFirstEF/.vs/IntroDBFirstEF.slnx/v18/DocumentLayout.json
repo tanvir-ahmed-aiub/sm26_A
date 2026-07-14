@@ -3,40 +3,60 @@
   "WorkspaceRootPath": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\views\\student\\scholarship.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\views\\student\\scholarship.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\ef\\tables\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\ef\\tables\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\ef\\sm26acontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\ef\\sm26acontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\ef\\tables\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\ef\\tables\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\ef\\tables\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\ef\\tables\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\ef\\tables\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC62A971-8AAC-418D-AC1A-F7E79169BF06}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\ef\\tables\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\views\\department\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\views\\department\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\ef\\sm26acontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\ef\\sm26acontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introdbfirstef\\introdbfirstef\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B17881B2-92AE-5BE5-66F9-6EFB6B5C5297}|IntroDBFirstEF\\IntroDBFirstEF.csproj|solutionrelative:introdbfirstef\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,50 +66,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "StudentController.cs",
-              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Controllers\\StudentController.cs",
-              "RelativeDocumentMoniker": "IntroDBFirstEF\\Controllers\\StudentController.cs",
-              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Controllers\\StudentController.cs",
-              "RelativeToolTip": "IntroDBFirstEF\\Controllers\\StudentController.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAcwAkAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-07T08:34:55.488Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Program.cs",
-              "RelativeDocumentMoniker": "IntroDBFirstEF\\Program.cs",
-              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Program.cs",
-              "RelativeToolTip": "IntroDBFirstEF\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-07T08:29:00.547Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Views\\Department\\Index.cshtml",
-              "RelativeDocumentMoniker": "IntroDBFirstEF\\Views\\Department\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Views\\Department\\Index.cshtml",
-              "RelativeToolTip": "IntroDBFirstEF\\Views\\Department\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "Scholarship.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Views\\Student\\Scholarship.cshtml",
+              "RelativeDocumentMoniker": "IntroDBFirstEF\\Views\\Student\\Scholarship.cshtml",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Views\\Student\\Scholarship.cshtml",
+              "RelativeToolTip": "IntroDBFirstEF\\Views\\Student\\Scholarship.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwCEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-07-07T08:16:20.548Z",
+              "WhenOpened": "2026-07-14T08:30:16.499Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "IntroDBFirstEF\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "IntroDBFirstEF\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-14T07:03:09.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Views\\Department\\Create.cshtml",
               "RelativeDocumentMoniker": "IntroDBFirstEF\\Views\\Department\\Create.cshtml",
@@ -102,52 +109,52 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DepartmentController.cs",
-              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Controllers\\DepartmentController.cs",
-              "RelativeDocumentMoniker": "IntroDBFirstEF\\Controllers\\DepartmentController.cs",
-              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Controllers\\DepartmentController.cs",
-              "RelativeToolTip": "IntroDBFirstEF\\Controllers\\DepartmentController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\EF\\Tables\\Department.cs",
+              "RelativeDocumentMoniker": "IntroDBFirstEF\\EF\\Tables\\Department.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\EF\\Tables\\Department.cs",
+              "RelativeToolTip": "IntroDBFirstEF\\EF\\Tables\\Department.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAkAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-07T08:03:26.345Z",
+              "WhenOpened": "2026-07-07T07:40:16.291Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Sm26AContext.cs",
-              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\EF\\Sm26AContext.cs",
-              "RelativeDocumentMoniker": "IntroDBFirstEF\\EF\\Sm26AContext.cs",
-              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\EF\\Sm26AContext.cs",
-              "RelativeToolTip": "IntroDBFirstEF\\EF\\Sm26AContext.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAcAAAAhAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Views\\Student\\Edit.cshtml",
+              "RelativeDocumentMoniker": "IntroDBFirstEF\\Views\\Student\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Views\\Student\\Edit.cshtml",
+              "RelativeToolTip": "IntroDBFirstEF\\Views\\Student\\Edit.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-14T07:10:34.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "IntroDBFirstEF\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "IntroDBFirstEF\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAuwBwAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-07T07:40:52.556Z",
+              "WhenOpened": "2026-07-07T08:34:55.488Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\appsettings.json",
-              "RelativeDocumentMoniker": "IntroDBFirstEF\\appsettings.json",
-              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\appsettings.json",
-              "RelativeToolTip": "IntroDBFirstEF\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-07-07T07:27:38.443Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 6,
               "Title": "Student.cs",
               "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\EF\\Tables\\Student.cs",
               "RelativeDocumentMoniker": "IntroDBFirstEF\\EF\\Tables\\Student.cs",
               "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\EF\\Tables\\Student.cs",
               "RelativeToolTip": "IntroDBFirstEF\\EF\\Tables\\Student.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwA8AAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-07T07:40:46.098Z",
               "EditorCaption": ""
@@ -155,15 +162,91 @@
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "Department.cs",
-              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\EF\\Tables\\Department.cs",
-              "RelativeDocumentMoniker": "IntroDBFirstEF\\EF\\Tables\\Department.cs",
-              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\EF\\Tables\\Department.cs",
-              "RelativeToolTip": "IntroDBFirstEF\\EF\\Tables\\Department.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-07T07:40:16.291Z",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "IntroDBFirstEF\\Views\\Department\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "IntroDBFirstEF\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-07T08:16:20.548Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Views\\Student\\Delete.cshtml",
+              "RelativeDocumentMoniker": "IntroDBFirstEF\\Views\\Student\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Views\\Student\\Delete.cshtml",
+              "RelativeToolTip": "IntroDBFirstEF\\Views\\Student\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-14T07:40:47.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Views\\Department\\Details.cshtml",
+              "RelativeDocumentMoniker": "IntroDBFirstEF\\Views\\Department\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Views\\Department\\Details.cshtml",
+              "RelativeToolTip": "IntroDBFirstEF\\Views\\Department\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-14T06:55:11.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Program.cs",
+              "RelativeDocumentMoniker": "IntroDBFirstEF\\Program.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Program.cs",
+              "RelativeToolTip": "IntroDBFirstEF\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAB4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T08:29:00.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "IntroDBFirstEF\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "IntroDBFirstEF\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T08:03:26.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Sm26AContext.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\EF\\Sm26AContext.cs",
+              "RelativeDocumentMoniker": "IntroDBFirstEF\\EF\\Sm26AContext.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\EF\\Sm26AContext.cs",
+              "RelativeToolTip": "IntroDBFirstEF\\EF\\Sm26AContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T07:40:52.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\appsettings.json",
+              "RelativeDocumentMoniker": "IntroDBFirstEF\\appsettings.json",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroDBFirstEF\\IntroDBFirstEF\\appsettings.json",
+              "RelativeToolTip": "IntroDBFirstEF\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-07T07:27:38.443Z"
             }
           ]
         }

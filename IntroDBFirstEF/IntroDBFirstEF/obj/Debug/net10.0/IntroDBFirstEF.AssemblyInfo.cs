@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IntroDBFirstEF")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2ab79cd1171657acc551df26ab6067e43b4f2ef8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+770b026f963269099f4454c2780d9023a6a061cc")]
 [assembly: System.Reflection.AssemblyProductAttribute("IntroDBFirstEF")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IntroDBFirstEF")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
