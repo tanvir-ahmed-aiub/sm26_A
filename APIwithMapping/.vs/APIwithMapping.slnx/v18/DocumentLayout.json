@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\apiwithmapping\\apiwithmapping\\ef\\tables\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|solutionrelative:apiwithmapping\\ef\\tables\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\apiwithmapping\\apiwithmapping\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|solutionrelative:apiwithmapping\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\apiwithmapping\\apiwithmapping\\models\\studentinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|solutionrelative:apiwithmapping\\models\\studentinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\apiwithmapping\\apiwithmapping\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|solutionrelative:apiwithmapping\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\apiwithmapping\\apiwithmapping\\models\\departmentinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|solutionrelative:apiwithmapping\\models\\departmentinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\apiwithmapping\\apiwithmapping\\mappingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|solutionrelative:apiwithmapping\\mappingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\apiwithmapping\\apiwithmapping\\models\\departmentcoursemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|solutionrelative:apiwithmapping\\models\\departmentcoursemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\apiwithmapping\\apiwithmapping\\ef\\tables\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|solutionrelative:apiwithmapping\\ef\\tables\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\apiwithmapping\\apiwithmapping\\models\\departmentstudentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|solutionrelative:apiwithmapping\\models\\departmentstudentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\apiwithmapping\\apiwithmapping\\models\\coursemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|solutionrelative:apiwithmapping\\models\\coursemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\apiwithmapping\\apiwithmapping\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|solutionrelative:apiwithmapping\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\apiwithmapping\\apiwithmapping\\models\\departmentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|solutionrelative:apiwithmapping\\models\\departmentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\apiwithmapping\\apiwithmapping\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|solutionrelative:apiwithmapping\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\apiwithmapping\\apiwithmapping\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7D822AD7-F581-451F-91B8-32303FE38C48}|APIwithMapping\\APIwithMapping.csproj|solutionrelative:apiwithmapping\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DepartmentInfoModel.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Models\\DepartmentInfoModel.cs",
+              "RelativeDocumentMoniker": "APIwithMapping\\Models\\DepartmentInfoModel.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Models\\DepartmentInfoModel.cs",
+              "RelativeToolTip": "APIwithMapping\\Models\\DepartmentInfoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T08:18:03.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentInfoModel.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Models\\StudentInfoModel.cs",
+              "RelativeDocumentMoniker": "APIwithMapping\\Models\\StudentInfoModel.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Models\\StudentInfoModel.cs",
+              "RelativeToolTip": "APIwithMapping\\Models\\StudentInfoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T08:04:08.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CourseModel.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Models\\CourseModel.cs",
+              "RelativeDocumentMoniker": "APIwithMapping\\Models\\CourseModel.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Models\\CourseModel.cs",
+              "RelativeToolTip": "APIwithMapping\\Models\\CourseModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T07:57:59.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DepartmentCourseModel.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Models\\DepartmentCourseModel.cs",
+              "RelativeDocumentMoniker": "APIwithMapping\\Models\\DepartmentCourseModel.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Models\\DepartmentCourseModel.cs",
+              "RelativeToolTip": "APIwithMapping\\Models\\DepartmentCourseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T07:57:22.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DepartmentStudentModel.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Models\\DepartmentStudentModel.cs",
+              "RelativeDocumentMoniker": "APIwithMapping\\Models\\DepartmentStudentModel.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Models\\DepartmentStudentModel.cs",
+              "RelativeToolTip": "APIwithMapping\\Models\\DepartmentStudentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T07:33:44.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\EF\\Tables\\Student.cs",
+              "RelativeDocumentMoniker": "APIwithMapping\\EF\\Tables\\Student.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\EF\\Tables\\Student.cs",
+              "RelativeToolTip": "APIwithMapping\\EF\\Tables\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T07:11:54.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentModel.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Models\\StudentModel.cs",
+              "RelativeDocumentMoniker": "APIwithMapping\\Models\\StudentModel.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Models\\StudentModel.cs",
+              "RelativeToolTip": "APIwithMapping\\Models\\StudentModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T07:11:51.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "APIwithMapping\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "APIwithMapping\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAgwCoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T07:10:57.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MappingConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\MappingConfig.cs",
+              "RelativeDocumentMoniker": "APIwithMapping\\MappingConfig.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\MappingConfig.cs",
+              "RelativeToolTip": "APIwithMapping\\MappingConfig.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwBcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T07:03:51.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\EF\\Tables\\Department.cs",
+              "RelativeDocumentMoniker": "APIwithMapping\\EF\\Tables\\Department.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\EF\\Tables\\Department.cs",
+              "RelativeToolTip": "APIwithMapping\\EF\\Tables\\Department.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T07:02:03.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DepartmentModel.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Models\\DepartmentModel.cs",
+              "RelativeDocumentMoniker": "APIwithMapping\\Models\\DepartmentModel.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Models\\DepartmentModel.cs",
+              "RelativeToolTip": "APIwithMapping\\Models\\DepartmentModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T07:01:58.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "APIwithMapping\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "APIwithMapping\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAuwEAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T07:01:02.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Program.cs",
+              "RelativeDocumentMoniker": "APIwithMapping\\Program.cs",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\Program.cs",
+              "RelativeToolTip": "APIwithMapping\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T07:00:04.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\appsettings.json",
+              "RelativeDocumentMoniker": "APIwithMapping\\appsettings.json",
+              "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\APIwithMapping\\APIwithMapping\\appsettings.json",
+              "RelativeToolTip": "APIwithMapping\\appsettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-04T06:58:08.128Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

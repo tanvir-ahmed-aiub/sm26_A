@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IntroWebAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b178101df15c1602addf816d481f5c9c6bbd9749")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c71d98aad6dca19379f0aff286a4f45a7fa2978e")]
 [assembly: System.Reflection.AssemblyProductAttribute("IntroWebAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IntroWebAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

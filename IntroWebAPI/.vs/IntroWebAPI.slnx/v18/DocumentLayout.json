@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{32452C7D-5B41-927E-442E-9EDF4A6BA2F5}|IntroWebAPI\\IntroWebAPI.csproj|solutionrelative:introwebapi\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{32452C7D-5B41-927E-442E-9EDF4A6BA2F5}|IntroWebAPI\\IntroWebAPI.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introwebapi\\introwebapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32452C7D-5B41-927E-442E-9EDF4A6BA2F5}|IntroWebAPI\\IntroWebAPI.csproj|solutionrelative:introwebapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{32452C7D-5B41-927E-442E-9EDF4A6BA2F5}|IntroWebAPI\\IntroWebAPI.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introwebapi\\introwebapi\\introwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{32452C7D-5B41-927E-442E-9EDF4A6BA2F5}|IntroWebAPI\\IntroWebAPI.csproj|solutionrelative:introwebapi\\introwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
@@ -21,10 +25,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{32452C7D-5B41-927E-442E-9EDF4A6BA2F5}|IntroWebAPI\\IntroWebAPI.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introwebapi\\introwebapi\\ef\\tables\\couse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{32452C7D-5B41-927E-442E-9EDF4A6BA2F5}|IntroWebAPI\\IntroWebAPI.csproj|solutionrelative:introwebapi\\ef\\tables\\couse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{32452C7D-5B41-927E-442E-9EDF4A6BA2F5}|IntroWebAPI\\IntroWebAPI.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introwebapi\\introwebapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{32452C7D-5B41-927E-442E-9EDF4A6BA2F5}|IntroWebAPI\\IntroWebAPI.csproj|solutionrelative:introwebapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{32452C7D-5B41-927E-442E-9EDF4A6BA2F5}|IntroWebAPI\\IntroWebAPI.csproj|c:\\users\\tanvir ahmed\\desktop\\.net\\a\\introwebapi\\introwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -62,7 +62,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "CourseModel.cs",
               "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroWebAPI\\IntroWebAPI\\Models\\CourseModel.cs",
               "RelativeDocumentMoniker": "IntroWebAPI\\Models\\CourseModel.cs",
@@ -70,12 +70,11 @@
               "RelativeToolTip": "IntroWebAPI\\Models\\CourseModel.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-02T08:24:51.226Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-02T08:24:51.226Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Couse.cs",
               "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroWebAPI\\IntroWebAPI\\EF\\Tables\\Couse.cs",
               "RelativeDocumentMoniker": "IntroWebAPI\\EF\\Tables\\Couse.cs",
@@ -83,8 +82,7 @@
               "RelativeToolTip": "IntroWebAPI\\EF\\Tables\\Couse.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAxwAsAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-02T08:24:36.558Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-02T08:24:36.558Z"
             },
             {
               "$type": "Document",
@@ -94,7 +92,7 @@
               "RelativeDocumentMoniker": "IntroWebAPI\\Controllers\\CourseController.cs",
               "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroWebAPI\\IntroWebAPI\\Controllers\\CourseController.cs",
               "RelativeToolTip": "IntroWebAPI\\Controllers\\CourseController.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAwwBwAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAwwBsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-02T08:24:31.465Z",
               "EditorCaption": ""
@@ -109,21 +107,19 @@
               "RelativeToolTip": "IntroWebAPI\\Models\\StudentModel.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAQwA0AAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-02T08:09:14.385Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-02T08:09:14.385Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "IntroWebAPI",
+              "DocumentIndex": 2,
+              "Title": "IntroWebAPI.csproj",
               "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroWebAPI\\IntroWebAPI\\IntroWebAPI.csproj",
               "RelativeDocumentMoniker": "IntroWebAPI\\IntroWebAPI.csproj",
               "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroWebAPI\\IntroWebAPI\\IntroWebAPI.csproj",
               "RelativeToolTip": "IntroWebAPI\\IntroWebAPI.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-08-02T07:36:15.92Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-02T07:36:15.92Z"
             },
             {
               "$type": "Document",
@@ -135,8 +131,7 @@
               "RelativeToolTip": "IntroWebAPI\\EF\\Sm26AContext.cs",
               "ViewState": "AgIAAA8AAAAAAAAAAAAowBIAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-02T07:31:06.216Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-02T07:31:06.216Z"
             },
             {
               "$type": "Document",
@@ -148,18 +143,17 @@
               "RelativeToolTip": "IntroWebAPI\\EF\\Tables\\Student.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAA5wA8AAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-02T07:27:23.931Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-02T07:27:23.931Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "StudentController.cs",
               "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroWebAPI\\IntroWebAPI\\Controllers\\StudentController.cs",
               "RelativeDocumentMoniker": "IntroWebAPI\\Controllers\\StudentController.cs",
               "ToolTip": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroWebAPI\\IntroWebAPI\\Controllers\\StudentController.cs",
               "RelativeToolTip": "IntroWebAPI\\Controllers\\StudentController.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAowDIAAAAOAAAAAAAAAA==",
+              "ViewState": "AgIAACsAAAAAAAAAAAA7wDIAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-02T07:11:24.153Z",
               "EditorCaption": ""
@@ -174,12 +168,11 @@
               "RelativeToolTip": "IntroWebAPI\\EF\\Tables\\Department.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-28T08:22:30.062Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-28T08:22:30.062Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "DepartmentController.cs",
               "DocumentMoniker": "C:\\Users\\Tanvir Ahmed\\Desktop\\.NET\\A\\IntroWebAPI\\IntroWebAPI\\Controllers\\DepartmentController.cs",
               "RelativeDocumentMoniker": "IntroWebAPI\\Controllers\\DepartmentController.cs",
@@ -187,8 +180,7 @@
               "RelativeToolTip": "IntroWebAPI\\Controllers\\DepartmentController.cs",
               "ViewState": "AgIAABIAAAAAAAAAAAAowBYAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-28T08:02:59.114Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-28T08:02:59.114Z"
             },
             {
               "$type": "Document",
@@ -200,8 +192,7 @@
               "RelativeToolTip": "IntroWebAPI\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-28T08:07:32.379Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-28T08:07:32.379Z"
             },
             {
               "$type": "Document",
@@ -213,8 +204,7 @@
               "RelativeToolTip": "IntroWebAPI\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-07-28T07:56:16.758Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-28T07:56:16.758Z"
             }
           ]
         }
