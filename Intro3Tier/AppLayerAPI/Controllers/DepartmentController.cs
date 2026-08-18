@@ -1,17 +1,22 @@
 ﻿using BLL.Services;
+using Microsoft.AspNetCore.Cors;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
+
 namespace AppLayerAPI.Controllers
 {
+   
     [Route("api/[controller]")]
     [ApiController]
+    [EnableCors("AllowNull")]
     public class DepartmentController : ControllerBase
     {
         DepartmentService service;
         public DepartmentController(DepartmentService service) { 
             this.service = service;
         }
+        [EnableCors("AllowNull")]
         [HttpGet("all")]
         public IActionResult All() {
             //call to BLL

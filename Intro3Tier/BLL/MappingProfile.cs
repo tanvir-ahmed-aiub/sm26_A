@@ -16,7 +16,10 @@ namespace BLL
                 dest => dest.CountStudents,
                 src => src.MapFrom(src => src.Students.Count)
                 );
-                
+            CreateMap<Student, StudentModel>().ReverseMap();
+            CreateMap<Student, StudentDeptModel>()
+                .ForMember(d => d.DeptName,
+                s => s.MapFrom(s => s.Dept.Name));
                
 
         }

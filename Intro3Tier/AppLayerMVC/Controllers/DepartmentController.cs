@@ -1,8 +1,10 @@
 ﻿using BLL.Services;
+using Microsoft.AspNetCore.Cors;
 using Microsoft.AspNetCore.Mvc;
 
 namespace AppLayerMVC.Controllers
 {
+    
     public class DepartmentController : Controller
     {
         DepartmentService service;
