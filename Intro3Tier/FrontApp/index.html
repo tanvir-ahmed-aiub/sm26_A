@@ -5,25 +5,41 @@
 <head>
 	<script>
 		function loadDoc() {
-  const xhttp = new XMLHttpRequest();
-  xhttp.onreadystatechange = function() {
-    if (this.readyState == 4 && this.status == 200) {
-	debugger;
-      document.getElementById("demo").innerHTML =
-      this.responseText;
-    }
-  };
-  xhttp.open("GET", " https://localhost:7251/api/department/all");
-  xhttp.send();
-}
+                  const xhttp = new XMLHttpRequest();
+                  xhttp.onreadystatechange = function() {
+                   if (this.readyState == 4 && this.status == 200) {
+	           var resp = this.responseText;
+		   var arr = JSON.parse(resp);
+		   var tableRows="";
+		   for(i=0;i<arr.length;i++){
+			var dept = arr[i];
+			debugger;
+			var row= "<tr><td>"+ dept.id+"</td><td>"+dept.name+"</td></tr>"	;
+			tableRows+=row;
+		   }
+	           document.getElementById("responseData").innerHTML=tableRows;
+                   }
+                 };
+                xhttp.open("GET", "https://localhost:7251/api/department/all");
+                xhttp.send();
+              }
  	</script>
 </head>
 <body>
 
-<div id="demo">
+<div>
   <h2>Let AJAX change this text</h2>
   <button type="button" onclick="loadDoc()">Change Content</button>
 </div>
-
+<div id="demo">
+	<table>
+		<tr>
+			<th>Id</th>
+			<th>Name</th>
+		</tr>
+		<tbody id="responseData">
+		</tbody>
+	</table>
+</div>
 </body>
 </html>

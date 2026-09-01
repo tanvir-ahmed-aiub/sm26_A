@@ -19,38 +19,45 @@ builder.Services.AddAutoMapper(typeof(MappingProfile));
 builder.Services.AddDbContext<Sm26AContext>(opt => { 
     opt.UseSqlServer(builder.Configuration.GetConnectionString("DbConn"));
 });
-
-
-builder.Services.AddCors(options =>
-{
-    options.AddPolicy("PublicApi", policy =>
-    {
+builder.Services.AddCors(opt => {
+    opt.AddPolicy("OpenAPI", policy => {
         policy.WithOrigins("null")
-              .AllowAnyHeader()
-              .AllowAnyMethod();
-    });
-    options.AddPolicy("AllowNull", policy =>
-    {
-        policy.WithOrigins("null")   // literal string "null"
-              .AllowAnyHeader()
-              .AllowAnyMethod();
-    });
-
-    options.AddPolicy("AdminApi", policy =>
-    {
-        policy.WithOrigins("https://admin.example.com")
-              .AllowAnyHeader()
-              .AllowAnyMethod()
-              .AllowCredentials();
-    });
-
-    options.AddPolicy("PartnerApi", policy =>
-    {
-        policy.WithOrigins("https://partner1.com", "https://partner2.com")
-              .WithMethods("GET", "POST")
-              .WithHeaders("Content-Type", "Authorization");
+        .AllowAnyHeader()
+        .AllowAnyMethod();
     });
 });
+
+
+//builder.Services.AddCors(options =>
+//{
+//    options.AddPolicy("PublicApi", policy =>
+//    {
+//        policy.WithOrigins("null")
+//              .AllowAnyHeader()
+//              .AllowAnyMethod();
+//    });
+//    options.AddPolicy("AllowNull", policy =>
+//    {
+//        policy.WithOrigins("null")   // literal string "null"
+//              .AllowAnyHeader()
+//              .AllowAnyMethod();
+//    });
+
+//    options.AddPolicy("AdminApi", policy =>
+//    {
+//        policy.WithOrigins("https://admin.example.com")
+//              .AllowAnyHeader()
+//              .AllowAnyMethod()
+//              .AllowCredentials();
+//    });
+
+//    options.AddPolicy("PartnerApi", policy =>
+//    {
+//        policy.WithOrigins("https://partner1.com", "https://partner2.com")
+//              .WithMethods("GET", "POST")
+//              .WithHeaders("Content-Type", "Authorization");
+//    });
+//});
 
 var app = builder.Build();
 

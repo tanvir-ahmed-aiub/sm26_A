@@ -9,14 +9,14 @@ namespace AppLayerAPI.Controllers
    
     [Route("api/[controller]")]
     [ApiController]
-    [EnableCors("AllowNull")]
+    
     public class DepartmentController : ControllerBase
     {
         DepartmentService service;
         public DepartmentController(DepartmentService service) { 
             this.service = service;
         }
-        [EnableCors("AllowNull")]
+        [EnableCors("OpenAPI")]
         [HttpGet("all")]
         public IActionResult All() {
             //call to BLL
